@@ -1,6 +1,6 @@
 Name:           pmd
-Version:        7.8.0
-Release:        1.2
+Version:        7.30.0
+Release:        1
 Summary:        Extensible cross-language static code analyzer and copy-paste detector (CPD)
 License:        BSD-style
 URL:            https://pmd.github.io/
