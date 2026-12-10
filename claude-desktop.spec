@@ -7,7 +7,7 @@
 %global __os_install_post %{nil}
 
 Name:           claude-desktop
-Version:        18.35363.2
+Version:        19.9903.0
 Release:        1%{?dist}
 Summary:        Official Claude AI desktop app from Anthropic — Chat, Cowork, and Claude Code
 

@@ -1,5 +1,5 @@
 Name:           claude-code
-Version:        2.1.339
+Version:        2.1.345
 Release:        0
 Summary:        An agentic coding tool that lives in your terminal
 License:        Proprietary
